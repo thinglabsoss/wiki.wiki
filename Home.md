@@ -2,17 +2,18 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 
 ## Known CarThing projects
 
-* [car-thing-reverse-engineering](https://github.com/err4o4/spotify-car-thing-reverse-engineering)
-* [superbird-bulkcmd](https://github.com/frederic/superbird-bulkcmd)
+* Reverse-Engineering effort by @err4o4: [car-thing-reverse-engineering](https://github.com/err4o4/spotify-car-thing-reverse-engineering)
+* Original Hack Repo "NotABug" from @frederic: [superbird-bulkcmd](https://github.com/frederic/superbird-bulkcmd)
 * [superbird-buildroot](https://github.com/frederic/superbird-buildroot)
-* [superbird-webapp](https://github.com/Merlin04/superbird-webapp)
-* [Superbird Custom Webapp](https://github.com/pajowu/superbird-custom-webapp)
-* [superbird-tool](https://github.com/bishopdynamics/superbird-tool)
+* Superbird Reconstructed App by @Merlin04: [superbird-webapp](https://github.com/Merlin04/superbird-webapp)
+* Run custom apps on spotify Car Thing by @pajowu: [Superbird Custom Webapp](https://github.com/pajowu/superbird-custom-webapp)
+* Crossplatform platform tool to flash Car Thing by @bishopdynamics: [superbird-tool](https://github.com/bishopdynamics/superbird-tool)
+* Non-premium version Car Thing App by @williamtcastro [Non-Premium Spotify](https://github.com/williamtcastro/carthing-non-premium-spotify)
 * [debian_chroot](https://github.com/bishopdynamics/spotify-car-thing_debian_chroot)
-* [debian-kiosk](https://github.com/bishopdynamics/superbird-debian-kiosk)
+* Wall Thing: Debian Chromium Kiosk on Spotify Car Thing (superbird) by @bishopdynamics:[debian-kiosk](https://github.com/bishopdynamics/superbird-debian-kiosk)
 * [bt](https://github.com/daniel5151/spotify-car-thing-bt) rust-based Desktop-Connector
 * [deskthing](https://github.com/relative/deskthing) C++ based desktop connector
-* [tt](https://github.com/null-dev/tt) egui port to carthing
+* egui port to carthing by @null-dev: [tt](https://github.com/null-dev/tt)
 
 
 ## Further interesting links
