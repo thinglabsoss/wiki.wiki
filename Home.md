@@ -6,6 +6,7 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 * [superbird-bulkcmd](https://github.com/frederic/superbird-bulkcmd)
 * [superbird-buildroot](https://github.com/frederic/superbird-buildroot)
 * [superbird-webapp](https://github.com/Merlin04/superbird-webapp)
+* [Superbird Custom Webapp](https://github.com/pajowu/superbird-custom-webapp)
 * [superbird-tool](https://github.com/bishopdynamics/superbird-tool)
 * [debian_chroot](https://github.com/bishopdynamics/spotify-car-thing_debian_chroot)
 * [debian-kiosk](https://github.com/bishopdynamics/superbird-debian-kiosk)
