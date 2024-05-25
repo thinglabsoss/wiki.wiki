@@ -10,7 +10,7 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 * Scripts to create debian chroot on spotify car thing by @bishopdynamics: [debian_chroot](https://github.com/bishopdynamics/spotify-car-thing_debian_chroot)
 * Wall Thing: Debian Chromium Kiosk on Spotify Car Thing (superbird) by @bishopdynamics: [debian-kiosk](https://github.com/bishopdynamics/superbird-debian-kiosk)
 * egui port to carthing by @null-dev: [tt](https://github.com/null-dev/tt)
-* Creating a custom boot logo by @Bastiti: [CarThing_CustomBootLogo](https://github.com/Bastiti/CarThing_CustomBootLogo)
+* Creating a custom boot logo by @Bastiti: [CarThing_CustomBootLogo](https://github.com/Bastiti/CarThing_CustomBootLogo) - you might want to use [aml-imgpack](https://github.com/bishopdynamics/aml-imgpack) for this.
 
 
 ## Things that run on CarThing
