@@ -19,6 +19,7 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 * Superbird Reconstructed App by @Merlin04: [superbird-webapp](https://github.com/Merlin04/superbird-webapp)
 * Non-premium version Car Thing App by @williamtcastro: [Non-Premium Spotify](https://github.com/williamtcastro/carthing-non-premium-spotify)
 * carthing-lastfmthing by @progamer63: [carthing-lastfmthing](https://github.com/progamer63/carthing-lastfmthing)
+* spotify-webapp by @theGyroid: [spotify-webapp](https://github.com/theGyroid/spotify-webapp)
 
 
 ## Communities
