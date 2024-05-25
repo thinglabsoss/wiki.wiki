@@ -4,13 +4,11 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 
 * Reverse-Engineering effort by @err4o4: [car-thing-reverse-engineering](https://github.com/err4o4/spotify-car-thing-reverse-engineering)
 * Original Hack Repo "NotABug" from @frederic: [superbird-bulkcmd](https://github.com/frederic/superbird-bulkcmd)
-* [superbird-buildroot](https://github.com/frederic/superbird-buildroot)
+* Buildroot environment by @frederic: [superbird-buildroot](https://github.com/frederic/superbird-buildroot)
 * Run custom apps on spotify Car Thing by @pajowu: [Superbird Custom Webapp](https://github.com/pajowu/superbird-custom-webapp)
 * Crossplatform platform tool to flash Car Thing by @bishopdynamics: [superbird-tool](https://github.com/bishopdynamics/superbird-tool)
-* [debian_chroot](https://github.com/bishopdynamics/spotify-car-thing_debian_chroot)
+* Scripts to create debian chroot on spotify car thing by @bishopdynamics: [debian_chroot](https://github.com/bishopdynamics/spotify-car-thing_debian_chroot)
 * Wall Thing: Debian Chromium Kiosk on Spotify Car Thing (superbird) by @bishopdynamics:[debian-kiosk](https://github.com/bishopdynamics/superbird-debian-kiosk)
-* [bt](https://github.com/daniel5151/spotify-car-thing-bt) rust-based Desktop-Connector
-* [deskthing](https://github.com/relative/deskthing) C++ based desktop connector
 * egui port to carthing by @null-dev: [tt](https://github.com/null-dev/tt)
 
 
@@ -20,6 +18,12 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 * Non-premium version Car Thing App by @williamtcastro: [Non-Premium Spotify](https://github.com/williamtcastro/carthing-non-premium-spotify)
 * carthing-lastfmthing by @progamer63: [carthing-lastfmthing](https://github.com/progamer63/carthing-lastfmthing)
 * spotify-webapp by @theGyroid: [spotify-webapp](https://github.com/theGyroid/spotify-webapp)
+
+
+## Things that run on a computer
+
+* rust-based Desktop-Connector by @daniel5151: [spotify_carthing_bt](https://github.com/daniel5151/spotify-car-thing-bt)
+* C++ based desktop connector by @relative: [deskthing](https://github.com/relative/deskthing)
 
 
 ## Communities
