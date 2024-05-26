@@ -27,6 +27,11 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 * C++ based desktop connector by @relative: [deskthing](https://github.com/relative/deskthing)
 
 
+## Various Documentation Things
+
+* EDN has [lots of photos and a teardown of the CarThing](https://www.edn.com/spotifys-car-thing-why-does-it-exist-is-the-crux-of-the-questioning/)
+
+
 ## Communities
 
 * [r/carthinghax](https://www.reddit.com/r/carthinghax/)
