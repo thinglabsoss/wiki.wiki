@@ -1,1 +1,2 @@
 * [Desk Stand for the CarThing](https://www.printables.com/de/model/125976-desk-stand-for-spotify-car-thing)
+* [Magnet mounting ring](https://cults3d.com/en/3d-model/gadget/spotify-car-thing-mounting-ring)
