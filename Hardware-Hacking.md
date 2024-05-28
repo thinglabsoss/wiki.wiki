@@ -1,0 +1,1 @@
+Permanent [Connector for unpopulated Serial Port footprint (TE Internal Part#: 1-2328702-0)](https://www.te.com/en/product-1-2328702-0.html) which would let you easily connect a 10 pin 0.5mm FPC. This goes next to the USB-C port.
