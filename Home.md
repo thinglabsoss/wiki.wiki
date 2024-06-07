@@ -20,6 +20,7 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 * carthing-lastfmthing by @progamer63: [carthing-lastfmthing](https://github.com/progamer63/carthing-lastfmthing)
 * spotify-webapp by @theGyroid: [spotify-webapp](https://github.com/theGyroid/spotify-webapp)
 * [Superbird MIDI Gadget](https://gist.github.com/blatayue/57165ddad2402ba7e708dcd7606975a3) by @blatayue creates a USB-MIDI interface
+* Hydrogen, an alternative Debian based Car Thing UI by @heliumoss: [hydrogen](https://github.com/heliumoss/hydrogen)
 
 
 ## Things that run on a computer
