@@ -1,7 +1,7 @@
 - [Home](https://github.com/Car-Thing-Hax-Community/wiki/wiki)
 - [How-to articles](https://github.com/Car-Thing-Hax-Community/wiki/wiki/HowTo-Articles)
-    - [Accessories](https://github.com/Car-Thing-Hax-Community/wiki/wiki/Accessories)
-    - [Custom kernel](https://github.com/Car-Thing-Hax-Community/wiki/wiki/Custom-kernel)
+- [Accessories](https://github.com/Car-Thing-Hax-Community/wiki/wiki/Accessories)
+- [Custom kernel](https://github.com/Car-Thing-Hax-Community/wiki/wiki/Custom-kernel)
 - [3d-Printing](https://github.com/Car-Thing-Hax-Community/wiki/wiki/3d-Printing)
 - [Hardware Hacking](https://github.com/Car-Thing-Hax-Community/wiki/wiki/Hardware-Hacking)
 
