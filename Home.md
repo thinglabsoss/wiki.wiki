@@ -22,6 +22,7 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 * [Superbird MIDI Gadget](https://gist.github.com/blatayue/57165ddad2402ba7e708dcd7606975a3) by @blatayue creates a USB-MIDI interface
 * Hydrogen, an alternative Debian based Car Thing UI by @heliumoss: [hydrogen](https://github.com/heliumoss/hydrogen)
 * Of course you can play Doom on the Car Thing by @blatayue: [Superbird DOOM](https://gist.github.com/blatayue/740c4ed5687c3e2e47163339531d55fe)
+* The DeskThing is a simple CarThing Chromium-based website that can communicate with a server run on the host via ADB (on port 8891) functioning as a socket. Integrated with Spotify, Discord, Weather, Audible, Launchpad, Trello. By @ItsRiprod: [DeskThing](https://github.com/ItsRiprod/DeskThing)
 
 
 ## Things that run on a computer
