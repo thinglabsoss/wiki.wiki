@@ -29,10 +29,14 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 * rust-based Desktop-Connector by @daniel5151: [spotify_carthing_bt](https://github.com/daniel5151/spotify-car-thing-bt)
 * C++ based desktop connector by @relative: [deskthing](https://github.com/relative/deskthing)
 
-
 ## Various Documentation Things
 
 * EDN has [lots of photos and a teardown of the CarThing](https://www.edn.com/spotifys-car-thing-why-does-it-exist-is-the-crux-of-the-questioning/)
+
+
+## Tools
+
+* Unsigned code loader for Amlogic BootROM by @frederic: [amlogic-usbdl](https://github.com/frederic/amlogic-usbdl) (including [this writeup about its use with a GoogleTV](https://fredericb.info/2021/11/booting-ubuntu-on-google-chromecast-with-google-tv.html#booting-ubuntu-on-google-chromecast-with-google-tv))
 
 
 ## Communities
