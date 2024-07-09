@@ -33,6 +33,7 @@ CarThing is a remote control for Spotify. It is also often called by its codenam
 ## Various Documentation Things
 
 * EDN has [lots of photos and a teardown of the CarThing](https://www.edn.com/spotifys-car-thing-why-does-it-exist-is-the-crux-of-the-questioning/)
+* Lots of notes by @alexcaoys collected here: [notes-superbird](https://github.com/alexcaoys/notes-superbird)
 
 
 ## Tools
