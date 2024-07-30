@@ -1,10 +1,12 @@
 ## Connectors and Pins
 
 ### Proximity sensor
-The sensor used for the automatic backlight is the [TMD2772](https://www.digikey.ie/htmldatasheets/production/1311389/0/0/1/tmd2772-tmd2772wa.html), which also has a proximity sensor. You can enable it by running: (needs to be done on every boot)
+The sensor used for the automatic backlight is the [TMD2772](https://www.digikey.ie/htmldatasheets/production/1311389/0/0/1/tmd2772-tmd2772wa.html), which also has a proximity sensor. You can enable it by running these commands: (needs to be done on every boot)
 
-`echo 1 > /sys/bus/iio/devices/iio:device0/events/in_proximity0_thresh_rising_en`
-
+```
+echo 1 > /sys/bus/iio/devices/iio:device0/events/in_proximity0_thresh_rising_en
+echo 1 > /sys/bus/iio/devices/iio:device0/in_proximity0_calibscale
+```
 then you can get the raw value with
 
 `cat /sys/bus/iio/devices/iio:device0/in_proximity0_raw`
